@@ -1,56 +1,40 @@
-<!-- Header GIF / Banner -->
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/fe8cc3e5-5b23-4c41-8148-ccc8f0f375a8" width="600" alt="Cybersecurity GIF">
+  <img src="https://github.com/user-attachments/assets/fe8cc3e5-5b23-4c41-8148-ccc8f0f375a8" width="600" alt="Sisyphus pushing the boulder uphill">
 </p>
 
-<h1 align="center">Hi, I'm 3m4n5👋</h1>
-<h3 align="center">Cloud Security | DevOps | Threat Intelligence | Detection Engineering</h3>
+<h1 align="center">3m4n5</h1>
 
 ---
 
-## 🔐 About Me
-Security Engineer passionate about Infrastructure-as-Code(IaC), Threat Intelligence, Detection Engineering and Red Team.
+I'm a security engineer working across vulnerability research, detection engineering and threat intelligence.
+Most of my time goes into finding bugs in the open source software everyone else builds on, and getting them fixed.
 
-- ☁️ I work with cloud-native security tooling
-- 🛠️ I build automation pipelines with DevOps/SecOps principles  
-- 🔎 I enjoy threat research, detection engineering, and threat intelligence
-- 📚 Currently learning: *Security-as-Code, CVE Submission, Web Exploitation*
+### 🧭 Threat Navigator
 
----
+Threat Navigator scans critical open source repositories for vulnerabilities, with the aim of keeping the
+internet a bit safer. Our tooling surfaces candidate issues at scale, but **a human reviews every report
+before it goes out**. Maintainers get a verified, reproducible finding, never unfiltered scanner output.
 
-## 🧰 Tech & Security Stack  
-**Cloud & Security:**  
-`Azure` · `Microsoft Sentinel` · `Entra ID` · `OpenCTI` · `KQL` 
+We've reported vulnerabilities to major vendors including **Microsoft, Vercel and IBM**. We also spend
+time on smaller projects I care about personally. Those deserve the same scrutiny, and they rarely have a
+security team of their own.
 
-**DevOps / Infra-as-Code:**  
-`Terraform` · `GitHub Actions` · `Azure Pipelines` · `Bicep`  
+### 🐞 Published advisories
 
-**Languages:**  
-`Python` · `Bash` · `PowerShell`
+| ID | Project | Severity | Issue |
+| :-- | :-- | :-- | :-- |
+| [CVE-2026-105744](https://github.com/advisories/GHSA-x3q2-h9hx-4r4j) · `GHSA-x3q2-h9hx-4r4j` | [docling](https://github.com/docling-project/docling) (IBM) | High · 7.5 | Arbitrary file read/write, and command execution when shell-escape is enabled, when rendering untrusted TikZ with the Tectonic engine |
+| [CVE-2025-65956](https://github.com/advisories/GHSA-7j46-f57w-76pj) · `GHSA-7j46-f57w-76pj` | [Formwork CMS](https://github.com/getformwork/formwork) | Medium · 6.5 | Stored cross-site scripting via blog tags |
 
----
+<sub>More reports are going through coordinated disclosure and will be listed here once they're published.</sub>
 
-## 🎓 Certifications  
+### 📓 Also on here
 
-- OSCP 
-- BTL2
-- Security+ 
-- Network+
-- Assorted MITRE ATT&CK Certifications
-- SC200
-- AZ900
+- [**Field Notes #001: SSTI**](https://github.com/3m4n5/field-notes-001-ssti): the first in a series on under-covered attack techniques, covering both how to exploit them and how to detect them.
+- [**opencti-iac**](https://github.com/3m4n5/opencti-iac): Terraform and Ansible to stand up a pre-configured OpenCTI instance on Hetzner, with ATT&CK, NVD and OTX feeds.
 
+<sub>Day to day: Azure · Sentinel · KQL · OpenCTI · Terraform · Ansible · GitHub Actions · Python · Bash · PowerShell</sub>
 
 ---
 
-## 📊 GitHub Stats (Optional)
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=3m4n5&show_icons=true&theme=tokyonight" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=3m4n5&layout=compact&theme=tokyonight" height="150">
-</p>
-
----
-
-<p align="center">
-  🚀 *1% every day*
-</p>
+<p align="center"><i>"One must imagine Sisyphus happy."</i><br>1% every day.</p>
